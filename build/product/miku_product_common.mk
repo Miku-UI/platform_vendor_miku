@@ -81,7 +81,8 @@ PRODUCT_PACKAGES += \
 # Charger mode images
 PRODUCT_PACKAGES += \
     charger_res_images \
-    product_charger_res_images
+    product_charger_res_images \
+    product_charger_res_images_vendor
 
 # fastbootd
 ifneq ($(TARGET_DISABLE_FASTBOOTD),true)
