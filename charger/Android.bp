@@ -1,0 +1,90 @@
+//
+// Copyright (C) 2020 The PixelROM Project
+// Copyright (C) 2021-2026 Miku UI
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//      http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+//
+
+prebuilt_etc {
+    name: "miku_charger_battery_fail",
+    filename: "battery_fail.png",
+    src: "images/charger/battery_fail.png",
+    relative_install_path: "res/images/charger",
+    product_specific: true,
+}
+
+prebuilt_etc {
+    name: "miku_charger_battery_fail_vendor",
+    filename: "battery_fail.png",
+    src: "images/charger/battery_fail.png",
+    relative_install_path: "res/images/charger",
+    proprietary: true,
+}
+
+prebuilt_etc {
+    name: "miku_charger_battery_scale",
+    filename: "battery_scale.png",
+    src: "images/charger/battery_scale.png",
+    relative_install_path: "res/images/charger",
+    product_specific: true,
+}
+
+prebuilt_etc {
+    name: "miku_charger_battery_scale_vendor",
+    filename: "battery_scale.png",
+    src: "images/charger/battery_scale.png",
+    relative_install_path: "res/images/charger",
+    proprietary: true,
+}
+
+prebuilt_etc {
+    name: "miku_charger_main_font",
+    filename: "main_font.png",
+    src: "images/charger/main_font.png",
+    relative_install_path: "res/images/charger",
+    product_specific: true,
+}
+
+prebuilt_etc {
+    name: "miku_charger_main_font_vendor",
+    filename: "main_font.png",
+    src: "images/charger/main_font.png",
+    relative_install_path: "res/images/charger",
+    proprietary: true,
+}
+
+prebuilt_etc {
+    name: "product_charger_res_images",
+    filename: "animation.txt",
+    required: [
+        "miku_charger_battery_fail",
+        "miku_charger_battery_scale",
+        "miku_charger_main_font",
+    ],
+    src: "values/charger/animation.txt",
+    relative_install_path: "res/values/charger",
+    product_specific: true,
+}
+
+prebuilt_etc {
+    name: "product_charger_res_images_vendor",
+    filename: "animation.txt",
+    required: [
+        "miku_charger_battery_fail_vendor",
+        "miku_charger_battery_scale_vendor",
+        "miku_charger_main_font_vendor",
+    ],
+    src: "values/charger/animation.txt",
+    relative_install_path: "res/values/charger",
+    proprietary: true,
+}
