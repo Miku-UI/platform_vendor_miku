@@ -14,8 +14,8 @@
 // limitations under the License.
 
 aconfig_value_set {
-    name: "aconfig_value_set-miku-cp2a",
+    name: "aconfig_value_set-miku-cp4a",
     values: [
-        "aconfig-values-miku-cp2a-com.android.graphics.bootanimation.flags-all",
+        "aconfig-values-miku-cp4a-com.android.graphics.bootanimation.flags-all",
     ],
 }
